@@ -1,16 +1,63 @@
-# React + Vite
+# RecruiterAI - The Future of Production-Grade Hiring
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![RecruiterAI Banner](https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-1.2.1&auto=format&fit=crop&w=2850&q=80)
 
-Currently, two official plugins are available:
+RecruiterAI is a premium, high-performance landing page designed for fast-growing teams. It leverages the power of AI to streamline the recruitment process, helping companies find their next superstar in days, not months.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Key Features
 
-## React Compiler
+- **🚀 Smart Navbar**: Floating glassmorphism design with intelligent text-color switching for perfect visibility over dark and light sections.
+- **💎 Interactive Logo Ticker**: A text-based, infinite-looping word cloud featuring premium hover interactions (15% scale-up, brand indigo glow, and animated reveals).
+- **📊 Gear Infographic**: A sophisticated "Production Grade" visual system that breaks down key recruitment metrics.
+- **💬 Bubble Testimonials**: Modern, masonry-style card layout with bento-grid aesthetics and distinct speech-bubble styling.
+- **❓ Animated FAQ**: High-impact accordion system with dynamic branding and smooth Framer Motion transitions.
+- **📱 Responsive by Design**: Fully optimized for mobile, tablet, and desktop with a custom hamburger menu system.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technology Stack
 
-## Expanding the ESLint configuration
+- **React**: Modern component-based architecture.
+- **Vite**: Ultra-fast build tool and development server.
+- **Tailwind CSS**: Utility-first CSS framework for custom, premium styling.
+- **Framer Motion**: Production-grade animation library for fluid, high-fidelity interactions.
+- **Lucide React**: Beautifully crafted open-source icons.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Getting Started
+
+To get a local copy up and running, follow these simple steps:
+
+### Prerequisites
+
+* npm
+  ```sh
+  npm install npm@latest -g
+  ```
+
+### Installation
+
+1. Clone the repo
+   ```sh
+  git clone https://github.com/yourusername/recruiterai-landing.git
+   ```
+2. Install dependencies
+   ```sh
+   npm install
+   ```
+3. Start the development server
+   ```sh
+   npm run dev
+   ```
+
+## 🎨 Design Philosophy
+
+RecruiterAI follows a **"Dark-Core, Glass-Surface"** aesthetic. 
+- **Palette**: Deep Indigo (#4F46E5), Rich Naval (#1E1B4B), and Slate Gradients.
+- **Typography**: Bold, high-contrast headings combined with clean, legible sans-serif body text.
+- **Interactions**: Subtle micro-animations and hover effects that provide immediate visual feedback without being distracting.
+
+## 📄 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
+
+---
+
+Built with ❤️ by the RecruiterAI Team.
